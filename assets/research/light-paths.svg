@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="386" viewBox="0 0 720 386" fill="none" stroke="#132e4e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2">
+  <title>Daylight across a street, a façade and a room</title>
+  <desc>A section through a glazed façade traces one sun ray to its point of incidence, where one path reaches an indoor observer and the reflected path reaches a pedestrian.</desc>
+  <defs>
+    <linearGradient id="warm" x1="0" x2="1" y1="0" y2="0.5">
+      <stop stop-color="#ffefb5"/><stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#46739a"/><stop offset=".45" stop-color="#bfdeea"/><stop offset=".50" stop-color="#eef6fc"/><stop offset="1" stop-color="#75aac7"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fff0a7"/><stop offset="1" stop-color="#ffdc72" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="bays" width="19" height="29" patternUnits="userSpaceOnUse">
+      <path d="M4 5h10v15H4z" stroke="none" fill="#b9cddd"/>
+      <path d="M0 25h19" stroke="#b3c6d9" stroke-width="1"/>
+    </pattern>
+    <pattern id="flats" width="28" height="20" patternUnits="userSpaceOnUse">
+      <path d="M1 3h22v11H1z" fill="#d9e3ed" stroke="none"/>
+      <path d="M0 15h25" stroke="#adc1d4" stroke-width="1"/>
+    </pattern>
+    <pattern id="cut" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0 10 10 0" stroke="#64829d" stroke-width="1"/>
+    </pattern>
+    <g id="tree">
+      <path d="M-1-49C-50-47-51-91-30-102C-36-129-4-155 15-133Q40-132 35-103C70-70 35-39-1-49" fill="#c6dcd7" stroke="#6b9693" stroke-width="1.5"/>
+      <path d="M-2-49Q-43-48-40-83Q-19-58-9-66Q-25-103 10-124Q30-130 35-103C70-70 35-39-2-49" fill="#9bbeb5" stroke="none"/>
+      <path d="M1 0V-101M1-41Q1-69-24-80M1-55Q4-77 27-91M1-75Q-2-94-16-100" stroke="#406965" stroke-width="3"/>
+    </g>
+    <g id="rayhead" fill="#c27c07" stroke="none"><path d="M-9-5 8 0-9 5-6 0Z"/></g>
+  </defs>
+
+  <!-- Street skyline and adjacent buildings -->
+  <circle cx="97" cy="36" r="63" stroke="none" fill="url(#glow)"/>
+  <g stroke="#b1c6d8" stroke-width="1.6">
+    <path d="M22 347V188h102v-32h77v71h58v-22h77v142" fill="#e1e9f2"/>
+    <path d="M142 157v-10h42v10m-50 13h58v159h-58Z" fill="url(#bays)"/>
+    <path d="M208 339V185h54v-42h45v60h46v139" fill="#edf2f7"/>
+    <path d="M268 331V149h33v182zM215 330V194h42v136zM309 331V211h38v120z" fill="url(#flats)" stroke="none"/>
+  </g>
+  <path d="M13 346V191h30V99h75v246" fill="#f2f7fa" stroke="#7f9cb6"/>
+  <path d="M14 344V199h27v145m7 0V109h64v235" fill="url(#bays)" stroke="none"/>
+  <path d="M39 98h84m-65-1V87h43v10m-62 28h84m-84 29h84m-84 29h84m-84 29h84m-84 29h84m-84 29h84m-84 29h84m-80-198v241" stroke="#7f9cb6" stroke-width="1.5"/>
+  <path d="M15 345v-27h28v-11h74v38M80 308v37m-17-37v37" fill="#96aec5" stroke="#7692aa"/>
+  <path d="M8 345h698v14H8Z" fill="#dfe8ef" stroke="none"/>
+  <path d="M8 345h699M8 359h699"/>
+  <path d="M8 350h340v9H8z" fill="url(#cut)" stroke="none"/>
+  <use href="#tree" transform="translate(68 345) scale(.93)"/>
+  <use href="#tree" transform="translate(275 345) scale(.90)"/>
+
+  <!-- Building section -->
+  <path fill="url(#warm)" stroke="none" d="M352 87H685V345H352Z"/>
+  <g stroke="#aabccc" stroke-width="1.5">
+    <path d="M375 345V88m284 257V88M376 325h309M375 105h310M375 121h310M472 89v55m108-55v55"/>
+    <path d="M415 144h219v6H415Z" stroke="#293e56" fill="#294462"/>
+    <path d="M419 152h210" stroke="#ffc238" stroke-width="3.8"/>
+    <path d="M649 88v257" stroke-dasharray="4 8"/>
+  </g>
+  <path d="M343 134V71h357v288H343v-94h16v80h326V86H359v48Z" fill="#173451"/>
+  <path d="M345 133V73h352v284H345v-92h12v81h329V84H357v49Z" fill="url(#cut)" stroke="none" opacity=".8"/>
+  <path d="M350 137 685 291V345H538L350 259Z" fill="#ffd45c" fill-opacity=".54" stroke="none"/>
+  <path d="M351 172 685 326V345H613L351 224Z" fill="#ffe698" stroke="none"/>
+  <path d="M337 126h34v9h-34zM337 260h34v9h-34z" fill="#fff"/>
+  <path d="M346 135h10v125h-10z" fill="url(#glass)"/>
+  <path d="M343 204h16v5h-16Z" fill="#123351"/>
+  <path d="M305 113h65v6h-65zM305 98h65v6h-65zM305 83h65v6h-65z" fill="#f1f6fc"/>
+  <path d="M365 265 537 345" stroke="#e5a80e" stroke-width="1.6"/>
+  <!-- Pedestrian looking up, and seated observer -->
+  <g stroke-width="1.7">
+    <g fill="#173451">
+      <path d="M142 276h20l-7 29-20 33-5-3 15-35Z" fill="#466889"/>
+      <path d="M130 334l5 3 2 6-12-5Z"/>
+      <path d="M149 281l8 29 13 30h7l-6-35-6-26Zm21 58h7l9 5h-16Z"/>
+      <path d="M152 244q-9 5-10 14l-2 26 29-2-2-27q-1-9-8-12Z" fill="#496d91"/>
+      <path d="M152 245v-7q-6-3-4-10c2-9 11-11 17-6l3 4 5 4-3 2q2 8-7 8v5Z" fill="#f3c68c"/>
+      <path d="M153 240c-6-3-10-13-3-19q10-8 17 1l-9 6v5l-3-2Z"/>
+    </g>
+    <path d="M159 246l-11 38" stroke-width="3.3"/>
+    <path d="M138 275h17v14h-17Z" fill="#ffbf3e"/>
+    <path d="M154 253 150 272l10 14m6-23 13 12" stroke="#1b395c" stroke-width="7"/>
+    <path d="M160 285l3 4m15-15 4 2" stroke="#c18455" stroke-width="4"/>
+    <path d="M553 300h55l5-32q0-7 6-6t5 8l-7 35q-1 6-9 6h-55Z" fill="#6a92ab"/>
+    <path d="M583 312v24m-20 6 20-6 21 6m-21-3v4" stroke-width="5"/>
+    <path d="M586 290q-16-2-42 6l-7 39h9l8-28h41l4-16zM538 334l-11 8h19v-8Z" fill="#142f50"/>
+    <path d="M586 261q-12-2-10-8l-2-3 4-4q1-10 12-10c12 0 16 15 7 22v8l-10 3Z" fill="#f1bf83"/>
+    <path d="M577 244q1-11 15-10 12 1 11 15 12 11 5 22l-14-6-2-15-5 2-1-9Z" fill="#1b395c"/>
+    <path d="M590 263q10-4 14 9l2 28h-33l6-28q2-9 11-9Z" fill="#597c9b"/>
+    <path d="M594 271 574 283l-23-1" stroke-width="9"/>
+    <path d="M594 271 574 283l-23-1" stroke="#8da7ba" stroke-width="5"/>
+    <path d="M551 282 543 283" stroke="#c18455" stroke-width="5"/>
+    <path d="M438 285h139v6H438Z" fill="#1b395c"/>
+    <path d="M448 292v53m118-53v53" stroke-width="4"/>
+    <path d="M482 258h5l11 23h41v4h-43Z" fill="#abc4d8"/>
+    <path d="M459 275h10v10h-10zm10 2q9 0 0 5" fill="#fff"/>
+    <path d="M647 328q-4-29-18-49m19 37q1-34 11-61m-11 63q12-22 26-28" stroke="#507569"/>
+    <path d="M641 298q-22-9-19-29 17 7 19 29M653 278q-12-14 10-35 5 23-10 35m3 29q4-23 22-24 0 14-22 24Z" fill="#6a9886"/>
+    <path d="M632 319h32l-4 26h-24Z" fill="#ffce42"/>
+  </g>
+  <!-- Angle of incidence equals angle of reflection at the vertical pane. -->
+  <path d="M97 36 351 148 578 248M351 148 167 229" stroke="#fff9df" stroke-width="7"/>
+  <path d="M97 36 351 148 578 248" stroke="#d59406" stroke-width="3"/>
+  <path d="M351 148 167 229" stroke="#bf7305" stroke-dasharray="7 6" stroke-width="3"/>
+  <use href="#rayhead" transform="translate(238 98.2) rotate(23.8)"/>
+  <use href="#rayhead" transform="translate(251 192) rotate(156.2)"/>
+  <use href="#rayhead" transform="translate(461 196.5) rotate(23.8)"/>
+  <circle cx="97" cy="36" r="25" fill="#ffcb39" stroke="none"/>
+  <circle cx="97" cy="36" r="33" stroke="#e1a103" stroke-width="1.5" stroke-dasharray="2 6"/>
+  <circle cx="351" cy="148" r="6" fill="#ffce42"/>
+  <g stroke="#7990a9" stroke-width="1.6">
+    <path d="M46 375H670M46 368v14m305-14v14m319-14v14M42 379l8-8m297 8 8-8m311 8 8-8"/>
+    <g stroke="#163755" fill="#ffcd41"><circle cx="120" cy="375" r="5"/><circle cx="351" cy="375" r="5"/><circle cx="600" cy="375" r="5"/></g>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="187" height="102" viewBox="0 0 187 102">
+  <title>Zahra Ramezani</title>
+  <path fill="#fff" fill-rule="evenodd" d="
+    M6 0H123C150 0 164 10 164 25
+    C164 41 153 50 136 53
+    C152 61 158 95 187 97V100
+    C146 106 142 71 123 55H108V76
+    Q100 81 91 82V16L29 91
+    C59 84 94 105 122 70L125 72
+    C106 116 52 91 0 102V99
+    L72 6H39C18 6 12 10 5 26H2Z
+    M108 6V49H122C138 49 145 42 145 27
+    C145 11 136 6 122 6Z"/>
+  <circle cx="22.5" cy="33" r="11.75" fill="#ffce42"/>
+</svg>
