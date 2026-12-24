@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 278" role="img">
+<title>Evaporative cooling and cross-ventilation concept</title>
+<defs><marker id="wind" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path fill="#77d7e3" d="M0 0 6 3 0 6Z"/></marker><marker id="warm" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path fill="#ffce42" d="M0 0 6 3 0 6Z"/></marker></defs>
+<g fill="none" stroke="#90a8be" stroke-width="2">
+<path d="M10 230H750M40 104 123 135H275M150 135V230M661 100H748"/>
+<path stroke="white" stroke-width="4" d="M254 111V91H635V112M274 93V119M274 190V229M620 91V120M620 185V229M274 229H620"/>
+<path d="m262 135 22-10m-22 26 22-10m-22 26 22-10m-22 26 22-10m325-38 22-10m-22 26 22-10m-22 26 22-10m-22 26 22-10M328 228V192H393V228M401 210H427V185M426 211V229M404 211V229M466 228V192H531V228M540 210H566V185M565 211V229M543 211V229"/>
+<path d="M160 214H246V229H160Z" fill="#418bac"/><path d="M169 202 205 149 243 202M182 207 204 155 228 207" stroke="#77d7e3" stroke-width="3" stroke-dasharray="2 7"/>
+<path stroke="#ffce42" stroke-width="3" d="M14 163Q79 160 147 187" marker-end="url(#warm)"/>
+<g stroke="#77d7e3" stroke-width="3" marker-end="url(#wind)"><path d="M208 187C295 149 315 128 402 142S539 180 605 156"/><path d="M638 150Q705 127 742 139"/></g>
+</g>
+<g font-family="Arial, sans-serif" font-size="18" fill="white"><text x="12" y="83" fill="#ffce42">Warm wind</text><text x="122" y="260">Water and mist</text><text x="382" y="260">Classroom</text><text x="450" y="49">Operable louvres</text><path d="m585 43 57 1v70" stroke="white" stroke-width="1" fill="none"/><text x="675" y="195" fill="#77d7e3">Outlet</text></g></svg>

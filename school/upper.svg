@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="130 86 770 780">
+<title>First floor schematic</title>
+<defs><pattern id="trees" patternUnits="userSpaceOnUse" width="57" height="51"><g fill="none" stroke="#7ea098" stroke-width="1.5"><circle cx="25" cy="27" r="18"/><circle cx="23" cy="24" r="18"/><path d="M25 14v26m-12-13h24m-20-9 16 17m0-16-16 16"/></g></pattern></defs>
+<path fill="url(#trees)" d="M329 854 530 655 636 762 799 599H884V854Z"/>
+<g stroke="#183451" stroke-linejoin="round" stroke-width="2.6">
+<path fill="#eee9dc" d="M302 114H882V424H816L801 464 729 524 788 590 631 746 528 644 310 850 158 846V599L214 537 154 459 201 408 176 380 271 277 302 248Z"/>
+<path fill="white" d="M302 114H472V226H302ZM583 114H882V307H675L616 365 583 330ZM145 295V359L307 519 476 350 365 241 213 392 145 324M234 688 433 489 525 397 696 568 651 617 526 490 301 755Z" stroke="#bdc9ce" stroke-width="1.4"/>
+<path fill="white" d="M184 380 276 278 346 348 235 458 185 405ZM394 390 516 268 604 354 581 377 608 396 571 434 543 405 470 475ZM580 377 681 284 788 390V468H705V425H629Z"/>
+<path fill="#6b9893" d="M170 827V610L256 528 335 602 307 628 335 651 260 726 307 772 528 550 677 700 631 746 528 643 326 845 307 827ZM630 540 667 503 778 612 740 651Z"/>
+<path stroke-width="1.6" d="m205 358 56 56m-13-102 59 59m126-20 76 76m-43-110 78 78m-81 19 92-92m-20-35-106 106m198-61 83 92m-52-121 71 70m-32 31 56-55M705 425l69-55" fill="none"/>
+</g>
+<g fill="#0b2947" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" stroke="white" stroke-width="8" paint-order="stroke"><text x="260" y="376" transform="rotate(-45 260 376)">Library</text><text x="499" y="373" transform="rotate(-45 499 373)">Offices</text><text x="704" y="391" transform="rotate(45 704 391)">Staff</text><text x="440" y="696" transform="rotate(-45 440 696)" fill="white" stroke="none">Learning terrace</text><text x="709" y="229" font-weight="normal" fill="#54677a">Roof</text><text x="182" y="130">N</text><path d="M182 145 168 183 182 175 196 183Z" stroke="none"/></g></svg>

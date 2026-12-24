@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>School of Future · Kerman | Zahra Ramezani</title>
+<meta name="description" content="A three-person competition proposal for a courtyard school in Kerman, Iran. Zahra Ramezani presents the design, energy model and daylight studies.">
+<meta name="theme-color" content="#091e39">
+<link rel="icon" href="../assets/zr-icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/source-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="school.css">
+<script defer src="school.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to project</a>
+<header><div class="wrap bar">
+<a class="brand" href="../" aria-label="Zahra Ramezani home"><img src="../assets/zr-monogram.svg" width="77" height="42" alt="ZR"><span>Zahra Ramezani</span></a>
+<a class="back" href="../#projects"><span aria-hidden="true">←</span> All projects</a>
+</div></header>
+<main id="main">
+<div class="opening"><div class="wrap">
+<div class="title"><div><p class="label">Future Building Competition</p>
+<h1>School of Future</h1></div>
+<p class="place">Boys’ primary school<br> Kerman, Iran <span> / </span> 2023–24</p></div>
+<figure class="hero"><img src="../assets/projects/school-1.jpeg" alt="Aerial rendering of the proposed school from the southwest, with a pair of roof pergolas and trees along the edge of the schoolyard." width="1465" height="757" fetchpriority="high"></figure>
+</div></div>
+<nav aria-label="Project sections"><div class="wrap">
+<a href="#design">Design</a><a href="#plans">Drawings</a><a href="#energy">Energy</a><a href="#daylight">Daylight</a><a href="#lighting">Lighting</a>
+<a href="#top" class="up" aria-label="Back to top">↑</a>
+</div></nav>
+<section id="design" class="wrap block">
+<div class="intro">
+<div><p class="label">01 &nbsp; Design approach</p>
+<h2>One school,<br> many courtyards</h2></div>
+<div><p class="lead">In Kerman’s hot, dry climate, how can children move between classrooms, play areas and gardens without crossing a single, exposed schoolyard?</p>
+<p>Our team of three broke the school into low wings around a series of smaller courts. Shaded walkways keep the yards in sight. From the dining hall, children can step straight out to play.</p>
+<aside><h3>My contribution</h3>
+<p>I worked on the architectural design with my two teammates and carried out most of the building performance analysis. I built the energy model, assessed the design against Part 19 of Iran’s National Building Regulations and studied ventilation, daylight and electric lighting.</p></aside></div>
+</div>
+<div class="spread">
+<figure><img class="axon" src="../assets/projects/school-2.png" alt="Southeast axonometric drawing showing classroom wings, sheltered outdoor spaces and terraced roofs." width="748" height="454" loading="lazy"><figcaption>Southeast axonometric view</figcaption></figure>
+<div><h3>The site shaped the plan</h3>
+<p>Three sides of the 100 × 100 m plot face urban blocks. The west opens to green space and the prevailing wind. We limited west-facing glass to keep late afternoon sun out of the classrooms.</p>
+<p>In this high-seismicity area, local fault lines informed the rotation of the wings. We proposed separate steel-framed volumes with concrete floor slabs.</p>
+<details><summary>Site and access</summary><p>The 10,000 m² site on Iran’s central plateau has Type II soil. Streets on all four sides have a six-metre carriageway and a two-metre footpath on either side. The design separates pedestrian arrivals from parking.</p></details></div>
+</div>
+<details class="process"><summary>Nine steps from courtyard to campus</summary>
+<ol><li><div class="step" style="--x:100%;--y:0%"></div>Start with a central court</li>
+<li><div class="step" style="--x:50%;--y:0%"></div>Rotate the building mass</li>
+<li><div class="step" style="--x:0%;--y:0%"></div>Divide the courtyard</li>
+<li><div class="step" style="--x:0%;--y:44.5%"></div>Connect the smaller courts</li>
+<li><div class="step" style="--x:50%;--y:44.5%"></div>Set out the rain garden</li>
+<li><div class="step" style="--x:100%;--y:44.5%"></div>Open up the entrance</li>
+<li><div class="step" style="--x:100%;--y:100%"></div>Locate parking</li>
+<li><div class="step" style="--x:50%;--y:100%"></div>Add the upper floor</li>
+<li><div class="step" style="--x:0%;--y:100%"></div>Complete the campus</li></ol></details>
+</section>
+<section id="plans" class="tint"><div class="wrap block">
+<p class="label">02 &nbsp; Architecture</p><h2>Moving through the school</h2>
+<div class="plans">
+<div>
+<div class="switch" aria-label="Drawing" role="group" id="drawing"><button aria-pressed="true" data-id="ground">Ground floor</button><button aria-pressed="false" data-id="upper">First floor</button><button aria-pressed="false" data-id="routes">Circulation</button></div>
+<p id="drawing-note" aria-live="polite">Classrooms line the smaller yards. A sports court, auditorium and library give the school places to gather, while the atrium links the teaching wings.</p>
+<div id="route-controls" hidden>
+<div class="switch small" role="group" aria-label="Circulation routes"><button aria-pressed="true">Pupils</button><button aria-pressed="false">Teachers</button><button aria-pressed="false">Parents</button><button aria-pressed="false">Visitors</button></div>
+<p id="route-description" aria-live="polite"></p></div>
+<details><summary>Teaching and shared spaces</summary><p>The programme includes preschool and primary classrooms, science and computer labs, art and music workshops, a library, a prayer room and a multipurpose hall. Pupils can rearrange the furniture in the hall for group activities.</p></details>
+<details><summary>Support and services</summary><p>Administrative offices, counselling and health rooms serve the teaching wings. The auditorium has backstage facilities, the gym has changing rooms and the dining hall connects to a kitchen. A small basement houses building services.</p></details>
+</div>
+<figure><div class="plan"><img id="plan-image" src="ground.jpeg" alt="Ground floor plan of the proposed school." width="439" height="439" loading="lazy">
+<svg viewBox="0 0 439 439" aria-hidden="true" id="paths" hidden>
+<path d="M92 427 Q67 377 119 332 L210 235 Q247 193 270 243 L310 291 M210 235 L160 280 Q100 331 50 266 M210 235 L169 196 130 158 M210 235 Q183 214 169 152 L140 124 200 68"/>
+<path d="M436 249 C370 249 355 185 322 224 S270 252 245 230 Q211 212 190 190 M245 230 L309 298 M245 230 L185 259 123 334"/>
+<path d="M4 165 Q49 148 83 105 L127 64 135 9 M83 105 L120 141 170 93 204 128"/>
+<path d="M436 118 Q393 109 377 76 Q366 55 328 66 Q308 73 288 48 L279 18 M288 48 L249 46 Q232 58 205 39 L147 35"/>
+</svg></div>
+<figcaption id="plan-caption">Ground floor plan · North is up</figcaption></figure>
+</div>
+<div class="elevations">
+<figure><img src="south.png" width="749" height="180" alt="South elevation with palm trees behind the perimeter screen." loading="lazy"><figcaption>South elevation</figcaption></figure>
+<figure><img src="west.png" width="651" height="179" alt="West elevation with small, recessed openings and a shaded terrace." loading="lazy"><figcaption>West elevation</figcaption></figure>
+</div>
+</div></section>
+<div class="wrap block scenes"><h2>From the street to the garden</h2>
+<div class="photos"><figure><img src="entry.jpeg" width="327" height="184" alt="A brick entrance façade and stepped seating at street level." loading="lazy"><figcaption>The main entrance</figcaption></figure>
+<figure><img src="lobby.jpeg" width="327" height="184" alt="A double-height entrance lobby open to the schoolyard." loading="lazy"><figcaption>A daylit atrium</figcaption></figure>
+<figure><img src="corridor.jpeg" width="327" height="184" alt="Pupils in a sunlit corridor beside a classroom." loading="lazy"><figcaption>The classroom corridor</figcaption></figure>
+<figure><img src="classroom.jpeg" width="327" height="184" alt="A teaching space with windows looking out onto trees." loading="lazy"><figcaption>A view from the desks</figcaption></figure>
+<figure><img src="yard.jpeg" width="327" height="184" alt="Children playing in the courtyard between two low classroom wings." loading="lazy"><figcaption>The shared play court</figcaption></figure>
+<figure><img src="garden.jpeg" width="327" height="184" alt="Children walking under palms in the outdoor learning garden." loading="lazy"><figcaption>The rain garden</figcaption></figure></div>
+<div class="pair"><div><h3>Water and shade</h3><p>We proposed native planting for shade, greywater reuse for irrigation and a rain garden for outdoor lessons. The green roof gives pupils space to read and grow plants.</p></div>
+<div><h3>A teaching roof</h3><p>Small solar panels and wind turbines on the western side would let pupils observe how renewable energy works. Shaded terraces extend learning beyond the classroom.</p></div></div>
+</div>
+<section class="night" id="energy"><div class="wrap block">
+<p class="label">03 &nbsp; DesignBuilder</p><h2>Energy and thermal comfort</h2>
+<div class="analysis">
+<div><p class="metric">63.82 <span>kWh/m² per year</span></p>
+<p>Modelled annual site energy use per square metre of conditioned floor area. The result was <strong>20.7% below the project target</strong> of 80.50 and <strong>8.8% below</strong> the Part 19 very low-energy threshold of 70.</p></div>
+<figure class="bars"><figcaption>Part 19 benchmarks &nbsp; / &nbsp; kWh/m² per year</figcaption>
+<div>Energy compliant · EC <b>140</b><i style="width:100%"></i></div>
+<div>Low energy · EC+ <b>80</b><i style="width:57.14%"></i></div>
+<div>Very low energy · EC++ <b>70</b><i style="width:50%"></i></div>
+<div>School proposal <b>63.82</b><i style="width:45.59%"></i></div></figure>
+</div>
+<details><summary>Energy model inputs and targets</summary>
+<div class="pair"><div><p>I assigned occupancy schedules, equipment and lighting loads, envelope materials, HVAC systems and seasonal temperature settings by zone. The model included operable windows and shading.</p>
+<p>Part 13 informed illuminance targets, Part 14 set outdoor air requirements by area and occupancy, and Part 19 supplied the energy benchmarks.</p></div>
+<table><caption>Annual intensity in kWh/m²</caption><thead><tr><th>Energy</th><th>Target</th><th>Model</th></tr></thead><tbody><tr><th>Site</th><td>80.50</td><td>63.82</td></tr><tr><th>Source</th><td>161.11</td><td>150.57</td></tr></tbody></table></div></details>
+<div class="pair"><div><h3>How air reaches the classrooms</h3><p>Operable louvres on opposite sides let the prevailing westerly wind cross the rooms. The proposal uses mist and water features to cool incoming air by evaporation. I studied airflow in a classroom, a corridor, the principal’s office and the entrance atrium.</p><img class="cool" src="cooling.svg" alt="Conceptual section showing warm wind passing over water and mist, then through operable classroom louvres on opposite sides." width="760" height="278" loading="lazy"></div>
+<div><h3>Comfort across the year</h3><p>The thermal model recorded <strong>7,323.33 comfort hours</strong> out of 8,760, or 83.6% of the full simulated year. This calculation includes hours when the school is empty.</p><div class="progress" aria-hidden="true"></div><p class="hours"><span>7,323 comfort hours</span><span>8,760 h</span></p></div></div>
+</div></section>
+<section class="wrap block" id="daylight">
+<p class="label">04 &nbsp; ClimateStudio</p><h2>Daylight, direct sun and views</h2>
+<p class="lead">Most of the assessed area received enough daylight. The atrium also received long periods of direct sun. Looking at the two maps together helps locate where shading matters most.</p>
+<div class="sun-grid">
+<div class="measures" role="group" aria-label="Select a ClimateStudio map">
+<button aria-pressed="true" data-id="sda">Spatial daylight autonomy <b>93.08%</b></button>
+<button aria-pressed="false" data-id="ase">Annual sunlight exposure <b>20.49%</b></button>
+<button aria-pressed="false" data-id="views">Quality views <b>98.53%</b></button>
+<button aria-pressed="false" data-id="glare">Spatial disturbing glare <b>17.00%</b></button>
+<button aria-pressed="false" data-id="lux">Average illuminance <b>2,500 lx</b></button>
+</div>
+<figure aria-live="polite"><img id="heat" src="sda.jpeg" width="339" height="347" alt="Spatial daylight autonomy map with green areas across the teaching wings." loading="lazy">
+<figcaption id="reading">The green areas received at least 300 lux of daylight for at least half the occupied hours (sDA).</figcaption></figure>
+</div>
+</section>
+<section class="tint" id="lighting"><div class="wrap block">
+<p class="label">05 &nbsp; DIALux &amp; ALFA</p><h2>Light at a pupil’s desk</h2>
+<div class="pair task"><div><p>I modelled electric lighting for both primary age groups. I checked horizontal illuminance across the room and on desks, then vertical illuminance on the whiteboard and monitor. The corridor study considered light at eye level.</p></div>
+<div class="rooms"><figure><img src="luminaires.jpeg" alt="DIALux simulation of classroom ceiling lights." width="264" height="209" loading="lazy"><figcaption>Classroom</figcaption></figure>
+<figure><img src="hallway.jpeg" alt="DIALux simulation of the circulation space." width="265" height="210" loading="lazy"><figcaption>Corridor</figcaption></figure></div></div>
+<div class="maps">
+<figure><img src="workplane.jpeg" width="221" height="199" alt="Horizontal illuminance across the classroom floor plan." loading="lazy"><figcaption>Classroom workplane</figcaption></figure>
+<figure><img src="desk.png" width="264" height="198" alt="Horizontal illuminance at a pupil’s desk." loading="lazy"><figcaption>Desk surface</figcaption></figure>
+<figure><img src="board.jpeg" width="249" height="199" alt="Vertical illuminance on the teaching board." loading="lazy"><figcaption>Whiteboard</figcaption></figure>
+</div>
+<details><summary>Melanopic light in two classrooms</summary>
+<div class="pair"><p>In ALFA, I looked at how much light reaches the eye in the two classrooms. The table shows the coverage reported in the equivalent melanopic lux (EML) study and the melanopic-to-photopic ratio (M/P). The competition sheet did not specify the EML threshold for coverage.</p>
+<table><caption>ALFA simulation</caption><thead><tr><th>Classroom</th><th>EML coverage</th><th>M/P</th></tr></thead><tbody><tr><th>Lower primary</th><td>99.6%</td><td>0.82</td></tr><tr><th>Upper primary</th><td>78.2%</td><td>0.82</td></tr></tbody></table></div></details>
+</div></section>
+<section class="wrap credits"><div><p class="label">Project credits</p><h2>Future Building Competition</h2></div>
+<div><p>Three-person competition entry, 2023–24<br>Integrated Design Studio I, Shahid Beheshti University<br>Studio supervisor &nbsp;·&nbsp; Dr. Hoda Homayouni</p><p>Architectural drawings and visualisations by the project team. Aerial rendering from the ISB Group catalogue. Performance results are simulations of the proposal.</p></div></section>
+</main>
+<footer><div class="wrap bar"><a class="back" href="../#projects"><span aria-hidden="true">←</span> All projects</a><a href="#top">Back to top &nbsp; ↑</a></div></footer>
+<dialog aria-label="Enlarged project image"><button class="close" aria-label="Close image">×</button><figure><img alt=""><figcaption></figcaption></figure></dialog>
+</body></html>

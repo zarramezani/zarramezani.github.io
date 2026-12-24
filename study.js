@@ -27,7 +27,7 @@ function openDialog(dialog) {
   dialog.showModal();
   dialog.scrollTop = 0;
 }
-for (const button of document.querySelectorAll('.open-project')) {
+for (const button of document.querySelectorAll('button.open-project')) {
   const dialog = document.getElementById(button.getAttribute('aria-controls'));
   button.addEventListener('click', () => openDialog(dialog));
 }
