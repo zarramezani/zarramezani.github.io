@@ -19,21 +19,33 @@ function group(selector,action){
 }
 const notes = {
   ground: [$('#drawing-note').textContent,$('#plan-caption').textContent],
-  upper: ['Upper rooms and planted terraces overlook the courts. The roof steps down towards the garden, making space for outdoor study above the classrooms.','First floor · Schematic redrawn from the competition plan'],
+  upper: ['Upper rooms and planted terraces overlook the courts. The roof steps down towards the garden, making space for outdoor study above the classrooms.','First floor · Redrawn from the competition plan'],
   routes: ['Four groups use different approaches to the school. Select a group to trace its route.','Circulation · Schematic routes over the original ground floor plan']
 };
 group('#drawing', id => {
   $('#drawing-note').textContent = notes[id][0];
   $('#plan-caption').textContent = notes[id][1];
-  $('#plan-image').src = id==='upper' ? 'upper.svg' : 'ground.jpeg';
+  $('#plan-image').src = id==='upper' ? 'first-floor.svg' : 'ground.jpeg';
   $('#plan-image').alt = notes[id][1];
   $('#route-controls').hidden = id !== 'routes';
   $('#paths').toggleAttribute('hidden',id !== 'routes');
+  if(id==='routes')showRouteCaption();
 });
-const routes = ['Pupils enter from the southwest and cross the shared court to reach the teaching wings and play areas.','Teachers approach from the eastern parking area and continue to the offices and teaching wings.','Parents approach from the west and north to reach the school offices.','Visitors approach the cultural and sports facilities along the northern edge of the campus.'];
+const routes = [
+  ['Pupils','Yellow dashes trace the routes from the teaching wings to the courts, play spaces and rain garden.'],
+  ['Teachers','Red dots connect the eastern parking area to the staff offices, courts and classroom wings.'],
+  ['Parents','Green dots follow the western approach to the school offices and the central courtyard.'],
+  ['Visitors','Blue dots trace public access to the auditorium and sports facilities along the northern edge.']
+];
+function showRouteCaption(){
+  const item=document.querySelector('#route-controls [aria-pressed=true]');
+  $('#plan-caption').textContent = item.textContent + ' · Circulation redrawn from the competition plan';
+  $('#plan-image').alt = item.textContent+' circulation on the ground floor';
+}
 function route(id,i){
-  $('#route-description').textContent = routes[i];
-  [...$('#paths').children].forEach((el,j)=>el.style.display = i===j?'':'none');
+  if (!$('#route-controls').hidden) showRouteCaption();
+  $('#route-description').textContent = routes[i][1];
+  [...document.querySelectorAll('#paths g[data-route]')].forEach((el,j)=>el.style.display = i===j?'':'none');
 }
 group('#route-controls',route);
 route(null,0);
@@ -50,7 +62,42 @@ group('.measures',id=>{
   $('#reading').textContent = measures[id][1];
 });
 const modal = $('dialog');
-for(const image of document.querySelectorAll('main figure:not(.plans figure) img')){
+const viewport = $('.viewer');
+const canvas = $('.canvas');
+const zoomIn = $('[data-in]');
+const zoomOut = $('[data-out]');
+const fit = $('[data-fit]');
+let scale = 1;
+let active = null;
+function zoomTo(value) {
+  const x = (viewport.scrollLeft + viewport.clientWidth/2)/canvas.offsetWidth;
+  const y = (viewport.scrollTop + viewport.clientHeight/2)/canvas.offsetHeight;
+  scale = Math.max(1,Math.min(4,value));
+  canvas.style.width = scale*100+'%';
+  canvas.style.height = scale*100+'%';
+  viewport.scrollLeft = x*canvas.offsetWidth - viewport.clientWidth/2;
+  viewport.scrollTop = y*canvas.offsetHeight - viewport.clientHeight/2;
+  zoomIn.disabled = scale>=4;
+  zoomOut.disabled = scale<=1;
+  fit.textContent = Math.round(scale*100)+'%';
+  viewport.classList.toggle('magnified',scale>1);
+}
+function display(trigger,visual,title){
+  active=trigger;
+  const copy = visual.cloneNode(true);
+  copy.removeAttribute('id');
+  copy.querySelectorAll('[id]').forEach(node=>node.removeAttribute('id'));
+  copy.querySelectorAll('svg defs').forEach(node=>node.remove());
+  if(copy.matches('img'))copy.loading='eager';
+  else copy.querySelectorAll('img').forEach(img=>img.loading='eager');
+  canvas.replaceChildren(copy);
+  $('dialog figcaption').textContent = title;
+  modal.showModal();
+  zoomTo(1);
+}
+const planButton=$('.expand-plan');
+planButton.addEventListener('click',()=>display(planButton,$('.plan'),$('#plan-caption').textContent));
+for(const image of document.querySelectorAll('main figure img, .process img')){
   if (image.closest('.plan')) continue;
   const trigger = document.createElement('button');
   trigger.className = 'zoom';
@@ -58,12 +105,31 @@ for(const image of document.querySelectorAll('main figure:not(.plans figure) img
   trigger.setAttribute('aria-haspopup','dialog');
   image.replaceWith(trigger);
   trigger.append(image);
-  trigger.addEventListener('click',()=>{
-    $('dialog img').src = image.src;
-    $('dialog img').alt = image.alt;
-    $('dialog figcaption').textContent = image.closest('figure').querySelector('figcaption')?.textContent || image.alt;
-    modal.showModal();
-  });
+  trigger.addEventListener('click',()=>display(trigger,image,image.closest('figure')?.querySelector('figcaption')?.textContent || image.alt));
 }
+zoomIn.addEventListener('click',()=>zoomTo(scale*1.5));
+zoomOut.addEventListener('click',()=>zoomTo(scale/1.5));
+fit.addEventListener('click',()=>zoomTo(1));
+modal.addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  if(['+','=','-','0'].includes(e.key)){
+    e.preventDefault();
+    zoomTo(e.key==='0'?1:e.key==='-'?scale/1.5:scale*1.5);
+  }
+});
+let grab;
+viewport.addEventListener('pointerdown',e=>{
+  if(e.pointerType==='touch'||scale===1||e.button!==0)return;
+  e.preventDefault();
+  viewport.setPointerCapture(e.pointerId);
+  grab=[viewport.scrollLeft+e.clientX,viewport.scrollTop+e.clientY];
+});
+viewport.addEventListener('pointermove',e=>{
+  if(!grab)return;
+  viewport.scrollLeft = grab[0] - e.clientX;
+  viewport.scrollTop = grab[1] - e.clientY;
+});
+viewport.addEventListener('lostpointercapture',()=>grab=null);
 $('.close').addEventListener('click',()=>modal.close());
-modal.addEventListener('click',e=>{if(e.target===modal) modal.close()});
+modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+modal.addEventListener('close',()=>{canvas.replaceChildren();active?.focus({preventScroll:true})});

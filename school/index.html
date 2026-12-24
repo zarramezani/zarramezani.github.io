@@ -9,8 +9,8 @@
 <link rel="icon" href="../assets/zr-icon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/source-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="school.css">
-<script defer src="school.js"></script>
+<link rel="stylesheet" href="school.css?v=2">
+<script defer src="school.js?v=2"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to project</a>
@@ -69,13 +69,69 @@
 <details><summary>Support and services</summary><p>Administrative offices, counselling and health rooms serve the teaching wings. The auditorium has backstage facilities, the gym has changing rooms and the dining hall connects to a kitchen. A small basement houses building services.</p></details>
 </div>
 <figure><div class="plan"><img id="plan-image" src="ground.jpeg" alt="Ground floor plan of the proposed school." width="439" height="439" loading="lazy">
-<svg viewBox="0 0 439 439" aria-hidden="true" id="paths" hidden>
-<path d="M92 427 Q67 377 119 332 L210 235 Q247 193 270 243 L310 291 M210 235 L160 280 Q100 331 50 266 M210 235 L169 196 130 158 M210 235 Q183 214 169 152 L140 124 200 68"/>
-<path d="M436 249 C370 249 355 185 322 224 S270 252 245 230 Q211 212 190 190 M245 230 L309 298 M245 230 L185 259 123 334"/>
-<path d="M4 165 Q49 148 83 105 L111 76 101 65 101 9 M83 105 L120 141 170 93 204 128"/>
-<path d="M436 118 Q393 109 377 76 Q366 55 328 66 Q308 73 288 48 L279 18 M288 48 L249 46 Q232 58 205 39 L147 35"/>
-</svg></div>
-<figcaption id="plan-caption">Ground floor plan · North is up</figcaption></figure>
+<svg viewBox="0 0 439 439" aria-hidden="true" id="paths" class="flows" hidden>
+<defs>
+<marker id="tip" markerWidth="5.6" markerHeight="5.6" refX="4.3" refY="2.8" orient="auto" viewBox="0 0 10 10"><path d="M1 1L9 5 1 9" fill="none" stroke="#fff" stroke-width="2.3"/><path d="M1 1L9 5 1 9" fill="none" stroke="context-stroke" stroke-width="1.7"/></marker>
+</defs>
+<g data-route="pupils" transform="translate(-1.75 -7.45) scale(.4803)" stroke="#ffbf00">
+<path d="M40 468Q50 482 95 467T167 486Q179 515 139 504"/>
+<path d="M112 461Q142 449 160 465T225 521C272 558 335 535 348 504Q359 480 319 492"/>
+<path d="M243 486C194 401 374 241 288 254Q263 250 250 265"/>
+<path d="M245 405C248 364 289 319 357 270S418 247 438 203Q462 155 511 181"/>
+<path d="M250 386Q260 327 210 289"/>
+<path d="M348 497Q360 554 408 525C479 479 460 491 494 480S595 400 585 401"/>
+<path d="M478 486Q521 447 554 392T548 324Q520 311 506 350"/>
+<path d="M472 487Q545 476 556 553"/>
+<path d="M557 554Q598 593 646 539"/>
+<path d="M613 610Q657 621 697 573"/>
+<path d="M670 656Q713 654 736 634"/>
+<path d="M595 620C588 678 728 641 726 775"/>
+<path d="M567 615Q605 691 564 725"/>
+<path d="M535 591Q558 620 507 675"/>
+<path d="M625 761Q638 702 614 679"/>
+<path d="M347 514C419 547 257 690 270 665"/>
+<path d="M309 654Q352 610 410 660"/>
+<path d="M286 689Q331 659 355 707"/>
+<path d="M290 727C265 796 391 774 432 840"/>
+<path d="M214 710Q110 730 125 794"/>
+<path d="M229 735Q220 786 246 819"/>
+<path d="M208 752Q181 809 214 862"/>
+<path d="M176 704Q107 704 111 661"/>
+<path d="M161 707Q94 748 62 703"/>
+<path d="M240 670Q206 701 154 613"/>
+<path d="M270 632Q235 646 208 564"/>
+</g>
+<g data-route="teachers" transform="translate(-16.15 -4.1) scale(.483)" stroke="#df4329">
+<path d="M934 554C873 557 857 493 882 472C923 440 898 562 840 514Q810 476 752 464T637 470"/>
+<path d="M586 450Q556 451 581 410C613 354 594 296 550 337"/>
+<path d="M585 451C513 463 521 418 517 397S499 419 475 384Q450 355 451 381"/>
+<path d="M585 467C548 449 412 499 441 535C458 556 486 517 466 506C419 482 349 632 319 628Q298 626 289 646"/>
+<path d="M590 488C562 466 549 599 596 536C610 518 535 510 577 560Q605 597 628 601"/>
+<path d="M483 439Q481 463 424 471C361 488 325 374 242 421C202 441 229 513 148 570L129 565"/>
+</g>
+<g data-route="parents" transform="translate(.55 -.12) scale(.4885)" stroke="#396329">
+<path d="M18 380Q109 410 135 467C157 510 75 521 89 477C104 426 176 507 107 560Q75 581 52 552"/>
+<path d="M95 421Q130 460 195 386C224 351 165 321 187 362Q205 393 227 357C244 332 217 287 203 270"/>
+<path d="M214 279C229 334 269 325 325 310S298 178 395 208C448 226 461 183 464 167"/>
+<path d="M118 406C168 359 242 430 214 441C184 448 184 390 229 392C275 397 322 502 384 442Q413 410 396 405"/>
+<path d="M379 442C426 468 477 423 475 385C474 348 449 425 408 362"/>
+<path d="M98 574Q73 610 38 598"/>
+</g>
+<g data-route="visitors" transform="translate(-8.9 -1.65) scale(.477)" stroke="#2864b6">
+<path d="M583 15C583 60 529 85 486 91"/>
+<path d="M569 79C611 65 544 43 547 58C560 104 628 50 565 43C530 42 545 98 567 109"/>
+<path d="M548 79C516 112 547 134 581 110S641 94 662 121Q715 180 731 121"/>
+<path d="M475 64C464 48 419 14 397 62S325 14 298 85"/>
+<path d="M473 74C453 71 443 150 388 103Q358 83 331 91"/>
+<path d="M304 125Q256 137 344 209"/>
+<path d="M294 151Q326 169 367 184"/>
+<path d="M794 124Q829 158 781 209"/>
+<path d="M916 222Q894 218 876 173T766 127"/>
+<path d="M916 227C871 218 891 245 871 241Q848 234 822 264"/>
+<path d="M873 240Q849 272 901 289M846 250Q833 305 899 313M844 251Q851 298 825 317"/>
+</g></svg>
+</div>
+<div class="planTools"><figcaption id="plan-caption">Ground floor plan · North is up</figcaption><button class="expand-plan" aria-haspopup="dialog" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg>Enlarge</button></div></figure>
 </div>
 <div class="elevations">
 <figure><img src="south.png" width="749" height="180" alt="South elevation with palm trees behind the perimeter screen." loading="lazy"><figcaption>South elevation</figcaption></figure>
@@ -143,5 +199,13 @@
 <div><p>Three-person competition entry, 2023–24<br>Integrated Design Studio I, Shahid Beheshti University<br>Studio supervisor &nbsp;·&nbsp; Dr. Hoda Homayouni</p><p>Architectural drawings and visualisations by the project team. Aerial rendering from the ISB Group catalogue. Performance results are simulations of the proposal.</p></div></section>
 </main>
 <footer><div class="wrap bar"><a class="back" href="../#projects"><span aria-hidden="true">←</span> All projects</a><a href="#top">Back to top &nbsp; ↑</a></div></footer>
-<dialog aria-label="Enlarged project image"><button class="close" aria-label="Close image">×</button><figure><img alt=""><figcaption></figcaption></figure></dialog>
+<dialog aria-label="Enlarged project image">
+<div class="tools">
+<button type="button" aria-label="Zoom out" data-out>−</button>
+<button type="button" title="Reset zoom" aria-label="Reset zoom" data-fit>100%</button>
+<button type="button" aria-label="Zoom in" data-in>+</button>
+<button class="close" type="button" aria-label="Close image" autofocus>×</button></div>
+<figure><div class="viewer" tabindex="0" aria-label="Image detail"><div class="canvas"></div></div><figcaption></figcaption></figure>
+</dialog>
+
 </body></html>
