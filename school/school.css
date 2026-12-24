@@ -63,8 +63,8 @@ ol{font-size:.9rem;list-style-position:inside;padding:1rem 0 2rem;text-align:cen
 .step{width:95%;max-width:240px;aspect-ratio:1.4;margin:0 auto .8rem;background:white url(process.jpeg) var(--x) var(--y) / 305% auto no-repeat}
 .tint{background:var(--mist)}
 .plans,.analysis,.sun-grid{align-items:center;margin-top:3rem}
-.plan{position:relative;background:white;max-width:480px;margin:auto;padding:3%}
-#paths{position:absolute;inset:calc(3% / 1.0);width:94%;height:94%;fill:none;stroke:#c93c19;stroke-width:4;stroke-linecap:round;filter:drop-shadow(0 0 1px white)}
+.plan{position:relative;background:white;max-width:480px;margin:auto;background-clip:border-box;padding:0}.plan img{width:94%;margin:auto}.plan{border-block:10px solid white}
+#paths{position:absolute;inset:0 3%;width:94%;height:100%;fill:none;stroke:#c93c19;stroke-width:4;stroke-linecap:round;filter:drop-shadow(0 0 1px white)}
 .plans figure figcaption,.sun-grid figcaption{text-align:center}
 .switch{gap:.25rem;flex-wrap:wrap;margin-bottom:1.4rem}
 .switch button{font-weight:600;font-size:.95rem;border-radius:4px;padding:.62rem .88rem;background:#e4eaf1;color:var(--ink)}
@@ -111,7 +111,7 @@ th:first-child{text-align:left}
 .credits{padding-block:4rem;font-size:.95rem}
 .credits h2{font-size:2rem}
 .zoom{display:block;position:relative;width:100%;cursor:zoom-in}
-.zoom:after{content:"↗";position:absolute;right:.55rem;bottom:.55rem;width:2rem;height:2rem;display:grid;place-items:center;background:var(--navy);color:white;opacity:0}
+.zoom:after{content:"";position:absolute;right:.55rem;bottom:.55rem;width:2rem;height:2rem;display:grid;place-items:center;background:linear-gradient(white,white) center/14px 2px no-repeat, linear-gradient(white,white) center/2px 14px no-repeat,var(--navy);color:white;opacity:0}
 .zoom:hover:after,.zoom:focus-visible:after{opacity:1}
 dialog{background:transparent;color:white;border:0;padding:0;width:max-content;max-width:96vw;max-height:96dvh}
 dialog::backdrop{background:#031226f5}
@@ -149,6 +149,8 @@ nav a{font-size:clamp(.72rem,3.35vw,.92rem);min-height:3.25rem}
 .intro br{display:none}
 .spread{margin-top:2.9rem}
 .plans,.analysis,.sun-grid,.elevations{margin-top:2rem}
+.plans>div{display:contents}.plans{gap:0}.plans figure{order:1;margin:1.3rem 0}.plans details{order:2;margin:0}.plans .switch{margin-bottom:1rem}
+.sun-grid{gap:1.4rem}
 .elevations img{height:auto}
 .photos,ol{grid-template-columns:repeat(2,minmax(0,1fr))}
 ol{gap:1.2rem .55rem;font-size:.77rem}
