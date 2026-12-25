@@ -60,7 +60,7 @@ details[open] summary:after{content:"−"}
 .process{border-bottom:1px solid var(--line)}
 ol,.photos,.maps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem}
 ol{font-size:.9rem;list-style-position:inside;padding:1rem 0 2rem;text-align:center}
-.step{width:95%;max-width:240px;aspect-ratio:1.4;margin:0 auto .8rem;background:white url(process.jpeg) var(--x) var(--y) / 305% auto no-repeat}
+
 .tint{background:var(--mist)}
 .plans,.analysis,.sun-grid{align-items:center;margin-top:3rem}
 .plan{position:relative;background:white;max-width:480px;margin:auto;background-clip:border-box;padding:0}.plan img{width:94%;margin:auto}.plan{border-block:10px solid white}
@@ -115,9 +115,9 @@ th:first-child{text-align:left}
 .zoom:hover:after,.zoom:focus-visible:after{opacity:1}
 .plan{border:0;max-width:505px;aspect-ratio:1/1;display:grid;place-items:center}
 .plan img{width:96%;height:96%;object-fit:contain;position:absolute;inset:2%}
-.plan .flows{position:absolute;inset:2%;width:96%;height:96%;fill:none;stroke-width:6.5;stroke-dasharray:1.75 11.5;stroke-linecap:round;filter:drop-shadow(0 0 1.6px #fff)}
-.flows g>path{marker-end:url(#tip)}
-.flows [data-route="pupils"]{stroke-dasharray:12 15;stroke-width:6}
+
+
+
 .planTools{display:flex;align-items:center;justify-content:space-between;gap:.85rem;max-width:505px;margin:.65rem auto 0}
 .plans .planTools figcaption{text-align:left;margin:0;font-size:.85rem}
 .expand-plan{display:flex;align-items:center;gap:.4rem;font-size:.88rem;color:var(--ink);font-weight:600;min-height:44px}
@@ -187,3 +187,14 @@ table{font-size:.87rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .cool{margin-top:1rem}.hours{display:flex;justify-content:space-between;font-size:.86rem;margin-top:.4rem}
+
+.process ol{list-style:none;counter-reset:phase}
+.process li{display:flex;flex-direction:column;align-items:center;counter-increment:phase}
+.process li:before{content:counter(phase,decimal-leading-zero);font-weight:bold;font-variant-numeric:tabular-nums;color:#406675}
+.process .zoom{order:-1;max-width:275px;aspect-ratio:1.15;display:grid;align-items:center}
+.canvas:has(.phase),.canvas:has(.axon){background:white}
+.canvas>img.axon,.canvas>img.phase{width:min(97cqw,calc(97cqh * var(--ratio)));height:auto;max-height:none;max-width:none}
+.sections{margin-top:2rem}
+.sections figure{margin:1rem auto 2rem;max-width:62rem;background:white;padding:1rem}
+@media(min-width:900px){.maps{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:701px) and (max-width:899px){.maps{grid-template-columns:repeat(2,minmax(0,1fr))}}

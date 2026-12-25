@@ -19,16 +19,15 @@ function group(selector,action){
 }
 const notes = {
   ground: [$('#drawing-note').textContent,$('#plan-caption').textContent],
-  upper: ['Upper rooms and planted terraces overlook the courts. The roof steps down towards the garden, making space for outdoor study above the classrooms.','First floor · Redrawn from the competition plan'],
-  routes: ['Four groups use different approaches to the school. Select a group to trace its route.','Circulation · Schematic routes over the original ground floor plan']
+  upper: ['Upper rooms and planted terraces overlook the courts. The roof steps down towards the garden, making space for outdoor study above the classrooms.','First floor plan · North is up'],
+  routes: ['Four groups use different approaches to the school. Select a group to trace its route.','Ground floor circulation']
 };
 group('#drawing', id => {
   $('#drawing-note').textContent = notes[id][0];
   $('#plan-caption').textContent = notes[id][1];
-  $('#plan-image').src = id==='upper' ? 'first-floor.svg' : 'ground.jpeg';
+  if (id!=='routes') $('#plan-image').src = 'drawings/'+id+'.webp';
   $('#plan-image').alt = notes[id][1];
   $('#route-controls').hidden = id !== 'routes';
-  $('#paths').toggleAttribute('hidden',id !== 'routes');
   if(id==='routes')showRouteCaption();
 });
 const routes = [
@@ -39,13 +38,13 @@ const routes = [
 ];
 function showRouteCaption(){
   const item=document.querySelector('#route-controls [aria-pressed=true]');
-  $('#plan-caption').textContent = item.textContent + ' · Circulation redrawn from the competition plan';
+  $('#plan-image').src = 'drawings/'+item.textContent.toLowerCase()+'.webp';
+  $('#plan-caption').textContent = item.textContent + ' · Ground floor circulation';
   $('#plan-image').alt = item.textContent+' circulation on the ground floor';
 }
 function route(id,i){
   if (!$('#route-controls').hidden) showRouteCaption();
   $('#route-description').textContent = routes[i][1];
-  [...document.querySelectorAll('#paths g[data-route]')].forEach((el,j)=>el.style.display = i===j?'':'none');
 }
 group('#route-controls',route);
 route(null,0);
@@ -57,7 +56,7 @@ const measures = {
   lux: ['False-colour map of illuminance across the teaching wings.','The project reported an average of 2,500 lux. The map shows how light levels change with distance from the windows.']
 };
 group('.measures',id=>{
-  $('#heat').src = id+'.jpeg';
+  $('#heat').src = 'drawings/'+id+'.webp';
   $('#heat').alt = measures[id][0];
   $('#reading').textContent = measures[id][1];
 });
