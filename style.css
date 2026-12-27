@@ -177,7 +177,6 @@ figcaption { font-size: 1rem; line-height: 1.52; color: var(--text); }
 .projects article { position:relative; }
 .project-frame { display:flex; align-items:center; justify-content:center; position:relative; width:100%; aspect-ratio:1.51; overflow:hidden; border-radius:.44rem; margin-bottom:1.05rem; background:white; }
 .cover { display:block; width:100%; height:100%; object-fit:cover; flex-shrink:0; transition:transform .32s ease; }
-.cover.arsh { object-position:50% 9%; }
 .cover.factory { object-position:50% 63%; }
 .cover.farhang { object-position:50% 18%; }
 .cover.park { position:absolute; width:166%; height:100%; object-position:center 76%; }
@@ -208,12 +207,9 @@ dialog::backdrop { background: rgb(3 14 30 / .76); }
 .concept .plate { min-height:0; background:#edf2f7; }
 .concept .plate img { width:100%; max-height:none; }
 .concept figcaption span { display:block; margin-top:.4rem; font-size:.875rem; color:#526680; }
-/* Frame the catalogue illustrations separately from their original captions. */
 #park-figure-0 img { object-fit: cover; aspect-ratio: 2.52; object-position: 50% 76%; }
-#park-figure-0 img, #park-figure-1 img, #arsh-figure-1 img, #arsh-figure-2 img { width: 100%; max-height: none; object-fit: cover; }
+#park-figure-0 img, #park-figure-1 img { width: 100%; max-height: none; object-fit: cover; }
 #park-figure-1 img { aspect-ratio: 4.16; object-position: top; }
-#arsh-figure-1 img { aspect-ratio: 1.84; object-position: 50% 38%; }
-#arsh-figure-2 img { aspect-ratio: 1.02; object-position: top; max-width: 25.25rem; }
 .chart { width: 100%; padding: 1.45rem; font-size: .925rem; line-height: 1.3; color: var(--ink); }
 .chart p { color: var(--muted); }
 .chart dl { margin: 1.35rem 0 0; }
