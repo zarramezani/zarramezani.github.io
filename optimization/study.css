@@ -200,3 +200,10 @@ th span{white-space:nowrap}
 .originals figure{min-width:0}
 .originals img{object-fit:contain;max-height:246px;max-width:377px;margin:auto}
 .originals .zoom{max-width:377px;margin:auto}
+.groups .zoom{border:1px solid var(--line);background:white;padding:1rem}
+.groups figure,.plots figure{position:relative}
+.groups .zoom,.plots .zoom{position:static}
+.groups .zoom:after,.plots .zoom:after{right:0;bottom:-.18rem}
+.plots .zoom:after{bottom:clamp(.9rem,2.4vw,1.9rem);right:clamp(1rem,2.5vw,2rem)}
+.groups figcaption,.plots figcaption{padding-right:2.55rem;min-height:1.75rem;display:flex;align-items:center}
+.groups figure:has(.zoom:hover) figcaption,.plots figure:has(.zoom:hover) figcaption{color:var(--ink)}
