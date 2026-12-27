@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dynamic façade optimization · Mashhad | Zahra Ramezani</title>
+<meta name="description" content="How Zahra Ramezani used Grasshopper, Honeybee, Galapagos and Wallacei to study daylight, glare and thermal loads in a south-facing office in Mashhad.">
+<meta name="theme-color" content="#091e39">
+<link rel="icon" href="../assets/zr-icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/source-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="study.css">
+<script defer src="study.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to project</a>
+<header><div class="wrap bar">
+<a class="brand" href="../" aria-label="Zahra Ramezani home"><img src="../assets/zr-monogram.svg" width="77" height="42" alt="ZR"><span>Zahra Ramezani</span></a>
+<a class="back" href="../#projects"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="#ffce42"><path d="M0 0h6v6H0zM10 0h6v6h-6zM0 10h6v6H0zM10 10h6v6h-6z"/></svg>All projects</a>
+</div></header>
+<main id="main">
+<section class="night" aria-labelledby="name">
+  <div class="wrap opening">
+    <div>
+      <p class="label">Mashhad, Iran · Summer 2024</p>
+      <h1 id="name">Dynamic façade optimization</h1>
+      <p class="lead">How can one window serve people who need more light to read and others whose work is sensitive to light?</p>
+      <p class="summary">I modeled an office with a folding screen on its south façade. I first adjusted the glazing and building orientation to limit thermal loads, then tested ten screen angles for daylight and glare.</p>
+      <a class="explore" href="#screen">Explore the screen <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2v15m-6-6 6 6 6-6"/></svg></a>
+    </div>
+    <figure data-zoom>
+      <img src="../assets/projects/office-concept.webp" width="764" height="508" fetchpriority="high" alt="Folded metal panels at different angles reveal the glazing behind the screen.">
+      <figcaption>South façade · AI-assisted concept illustration</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="wrap paired screen" id="screen" aria-labelledby="angle-title">
+  <div>
+    <p class="label">Shading geometry</p>
+    <h2 id="angle-title">One screen, ten angles</h2>
+    <p>I defined ten positions in Grasshopper, from 13° to 170°. The selected position was <strong>45°</strong> in both noon simulations, despite the difference in cloud cover.</p>
+    <div class="adjustment" hidden>
+      <div class="current"><label for="angle">Module angle</label><output id="reading" for="angle">45°</output></div>
+      <input id="angle" type="range" min="0" max="9" value="2" step="1" aria-valuetext="45 degrees" aria-describedby="angle-help">
+      <div class="scale" aria-hidden="true"><span>13°</span><span>170°</span></div>
+      <button type="button" class="reset">Return to 45° <span aria-hidden="true">↺</span></button>
+    </div>
+  </div>
+  <figure>
+    <svg id="folds" viewBox="0 0 720 384" role="img" aria-label="Schematic view of the folded shading screen at 45 degrees" hidden>
+      <defs>
+        <linearGradient id="glass" x1="0" y1="0" x2=".28" y2="1">
+          <stop stop-color="#293b50"/><stop offset=".54" stop-color="#536779"/><stop offset="1" stop-color="#1b2b3c"/>
+        </linearGradient>
+        <linearGradient id="ledge" x2="0" y2="1"><stop stop-color="#9d9c99"/><stop offset="1" stop-color="#d0ccc6"/></linearGradient>
+        <linearGradient id="clad" x1="0" y1=".1" x2=".9" y2=".6"><stop stop-color="#e7e4dc"/><stop offset="1" stop-color="#c1c1bc"/></linearGradient>
+        <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M0 0H34 M0 0V34" stroke="#d3dae0" stroke-width=".8"/></pattern>
+        <filter id="soft" x="-25%" y="-45%" width="150%" height="190%"><feGaussianBlur stdDeviation="9"/></filter>
+      </defs>
+      <rect width="720" height="384" fill="#f3f5f7"/>
+      <rect width="720" height="384" fill="url(#grid)"/>
+      <g transform="translate(48 88) skewY(-5)">
+        <path d="M-11 236h631l37 28H5z" fill="#55616a" opacity=".37" filter="url(#soft)"/>
+        <path d="M0 0 45 -23H652L607 0Z" fill="#faf8f3" stroke="#c7cbcf"/>
+        <path d="M607 0 652 -23V217L607 240Z" fill="url(#ledge)"/>
+        <path d="M0 0H607V240H0Z" fill="url(#clad)"/>
+        <rect x="17" y="61" width="576" height="119" fill="url(#glass)" stroke="#777776" stroke-width="4"/>
+        <path d="M17 166 248 61h97L76 180H17zM348 180 552 61h33L397 180z" fill="#f7fafb" opacity=".09"/>
+        <path d="M89 60v120m72-120v120m72-120v120m72-120v120m72-120v120m72-120v120m72-120v120" stroke="#b3b5b1" stroke-width="2"/>
+        <g id="shade"></g><g id="panels"></g>
+      </g>
+    </svg>
+    <img class="fallback" src="../assets/projects/office-1.jpeg" alt="The array of adjustable shading elements on the office façade." width="344" height="183">
+    <figcaption id="angle-help">The screen sits in front of the south-facing glazing.</figcaption>
+  </figure>
+  <details class="originals">
+    <summary>Original study models</summary>
+    <div>
+      <figure data-zoom><img src="../assets/projects/office-1.jpeg" alt="Shading array of repeated folded vertical elements." width="344" height="183" loading="lazy"><figcaption>Folding modules across the south wall</figcaption></figure>
+      <figure data-zoom><img src="../assets/projects/office-2.jpeg" alt="An orange shading grid covers the blue window surface of the single-room model." width="377" height="246" loading="lazy"><figcaption>Screen, glazing and office geometry</figcaption></figure>
+    </div>
+  </details>
+</section>
+<section class="mist" aria-labelledby="thermal-title">
+  <div class="wrap paired thermal">
+    <div>
+      <p class="label">Thermal loads</p>
+      <h2 id="thermal-title">How much glass?</h2>
+      <p>I started with an 8 × 12 m office in Honeybee. Glazing covered 55% of the south wall. I used Galapagos to vary four inputs together and minimize a weighted combination of heating and cooling loads.</p>
+      <p>The selected design reduced the glazed share to <strong>42%</strong>. I used this configuration for the daylight study.</p>
+    </div>
+    <div>
+      <table>
+        <caption>Galapagos · Single-objective search</caption>
+        <thead><tr><th scope="col">Variable</th><th scope="col">Range</th><th scope="col">Selected</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">South window-to-wall ratio</th><td>30–80%</td><td>42%</td></tr>
+          <tr><th scope="row">Rotation from north–south</th><td>−45° to 45°</td><td>−3°</td></tr>
+          <tr><th scope="row">Glass U-value <span>(W/m²·K)</span></th><td>2.5–5.5</td><td>2.5</td></tr>
+          <tr><th scope="row">Solar heat gain coefficient</th><td>0.20–0.80</td><td>0.80</td></tr>
+        </tbody>
+      </table>
+      <p class="note">The model reported 44.66 kW for heating and 41.93 kW for cooling at the selected settings.</p>
+    </div>
+  </div>
+</section>
+<section class="wrap paired desks" aria-labelledby="desks-title">
+  <div>
+    <p class="label">Visual comfort</p>
+    <h2 id="desks-title">Light at each desk</h2>
+    <p>One average value for the whole room would hide differences between tasks. I assigned an illuminance range and a glare threshold to each group of desks. Six additional sensors tracked light between desks.</p>
+    <div class="choices" role="group" aria-label="Highlight a group on the plan" hidden>
+      <button type="button" data-choice="a" aria-pressed="true" aria-controls="group-a">Group A</button>
+      <button type="button" data-choice="b" aria-pressed="false" aria-controls="group-b">Group B</button>
+      <button type="button" data-choice="c" aria-pressed="false" aria-controls="group-c">Group C</button>
+    </div>
+    <div class="groups" aria-live="polite">
+      <article id="group-a">
+        <h3>Higher light levels for reading</h3>
+        <p>Four desks served people with low vision. I set their illuminance targets at 1.5 times the reference range of 300–1,000 lux.</p>
+        <dl><div><dt>Illuminance</dt><dd>450–1,500 lx</dd></div><div><dt>Glare threshold</dt><dd>0.45</dd></div></dl>
+        <figure data-zoom><img src="glare-a.png" alt="Group A glare expression. Above 0.45, multiply the value by 1.5 before calculating its distance from 0.45." width="874" height="76"><figcaption>Grasshopper · Group A glare penalty</figcaption></figure>
+      </article>
+      <article id="group-b">
+        <h3>Light-sensitive tasks</h3>
+        <p>Three desks needed lower light levels. I set their range at 60% of the standard range and used the strictest glare threshold.</p>
+        <dl><div><dt>Illuminance</dt><dd>180–600 lx</dd></div><div><dt>Glare threshold</dt><dd>0.21</dd></div></dl>
+        <figure data-zoom><img src="glare-b.png" alt="Group B glare expression. Above 0.21, multiply the value by 1.5 before calculating its distance from 0.21." width="874" height="76"><figcaption>Grasshopper · Group B glare penalty</figcaption></figure>
+      </article>
+      <article id="group-c">
+        <h3>Occasional office use</h3>
+        <p>Two desks belonged to people who usually worked remotely. I grouped these desks with the six numbered sensors for the glare check.</p>
+        <dl><div><dt>Illuminance</dt><dd>300–1,000 lx</dd></div><div><dt>Glare threshold</dt><dd>0.35</dd></div></dl>
+        <figure data-zoom><img src="glare-c.png" alt="Group C and numbered sensor expression. Above 0.35, multiply the value by 1.5 before calculating its distance from 0.35." width="874" height="129"><figcaption>Grasshopper · Group C and numbered sensor glare penalty</figcaption></figure>
+      </article>
+    </div>
+  </div>
+  <figure class="floor">
+    <div class="drawing">
+      <span class="length">12 m</span><span class="width">8 m</span>
+      <span class="north" aria-label="North">N<svg width="24" height="29" viewBox="0 0 24 29" fill="currentColor" aria-hidden="true"><path d="m12 0 11 28-11-8-11 8Z"/></svg></span>
+      <div class="plan" aria-label="Office plan, north at the top">
+        <span data-desk="a">A1</span><span>01</span><span data-desk="b">B1</span>
+        <span>02</span><span data-desk="c">C2</span><span data-desk="a">A2</span>
+        <span data-desk="b">B2</span><span>03</span><span data-desk="a">A3</span>
+        <span data-desk="c">C1</span><span>04</span><span>05</span>
+        <span data-desk="a">A4</span><span>06</span><span data-desk="b">B3</span>
+      </div>
+      <span class="south">South window</span>
+    </div>
+    <figcaption>Office plan · Nine desks and six additional sensors</figcaption>
+  </figure>
+</section>
+<section class="results mist" aria-labelledby="results-title">
+  <div class="wrap block">
+    <p class="label">Wallacei results</p>
+    <h2 id="results-title">Two skies, the same noon setting</h2>
+    <p class="intro">I compared the screen positions on the least and most overcast days in the Mashhad weather data. I looked for enough light at each desk, less glare and a more even spread of daylight across the room to limit the need for electric lighting. Each run used five generations of three candidates.</p>
+    <div class="plots">
+      <figure data-zoom>
+        <div><h3>Least cloud cover</h3><span>45°</span></div>
+        <p>29 Khordad · 12:00</p>
+        <img src="low-cloud.png" loading="lazy" width="644" height="242" alt="Wallacei parallel coordinates plot for the day with least cloud cover. The selected black line peaks at the second objective.">
+        <figcaption>Generation 0 · Individual 0</figcaption>
+      </figure>
+      <figure data-zoom>
+        <div><h3>Most cloud cover</h3><span>45°</span></div>
+        <p>20 Dey · 12:00</p>
+        <img src="high-cloud.png" loading="lazy" width="643" height="231" alt="Wallacei parallel coordinates plot for the day with most cloud cover. The selected black line rises toward the third objective.">
+        <figcaption>Generation 3 · Individual 1</figcaption>
+      </figure>
+    </div>
+    <p class="key">The black line traces the selected candidate across the three fitness objectives in each Wallacei plot.</p>
+    <div class="finding">
+      <h3>What I would test next</h3>
+      <p>The same angle emerged in both noon cases, but the search covered only ten positions. On the clearer day, the selected candidate already appeared in the first generation. I would test finer steps around 45° and compare morning and afternoon conditions before choosing a control schedule.</p>
+    </div>
+  </div>
+</section>
+<section class="wrap paired credits" aria-labelledby="credit-title">
+  <div><p class="label">Academic project</p><h2 id="credit-title">Building Physics II</h2><p>Lighting · Mashhad, Iran · Summer 2024</p></div>
+  <dl>
+    <div><dt>Modeling and analysis</dt><dd>Zahra Ramezani</dd></div>
+    <div><dt>Supervisor</dt><dd>Dr. Mohammad Tahsildoost</dd></div>
+  </dl>
+</section>
+</main>
+<footer><div class="wrap bar"><a href="../#projects">All projects</a><a href="#top">Back to top</a></div></footer>
+<dialog aria-label="Enlarged project image">
+<div class="tools">
+<button type="button" aria-label="Zoom out" data-out>−</button>
+<button type="button" title="Reset zoom" aria-label="Reset zoom" data-fit>100%</button>
+<button type="button" aria-label="Zoom in" data-in>+</button>
+<button class="close" type="button" aria-label="Close image" autofocus>×</button></div>
+<figure><div class="viewer" tabindex="0" aria-label="Image detail"><div class="canvas"></div></div><figcaption></figcaption></figure>
+</dialog>
+
+</body></html>

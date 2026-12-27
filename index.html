@@ -274,7 +274,7 @@
           <article data-type="Academic">
             <div class="project-frame frame-office"><img class="cover office" src="assets/projects/office-concept.webp" width="764" height="508" alt="Folded metal panels at different angles reveal the glazing behind the screen." loading="lazy"></div>
             <p class="meta">Academic · Mashhad</p>
-            <h3><button type="button" class="open-project" aria-haspopup="dialog" aria-controls="office">Dynamic façade optimization</button></h3>
+            <h3><a class="open-project" href="optimization/" style="text-decoration:none">Dynamic façade optimization</a></h3>
           </article>
           <article data-type="Professional">
             <div class="project-frame frame-farhang"><img class="cover farhang" src="assets/projects/farhang-1.jpeg" alt="The narrow street frontage on Farhang Boulevard." loading="lazy" width="668" height="982"></div>
@@ -420,41 +420,6 @@
       <a href="#home">Back to top</a>
     </div>
   </footer>
-  <dialog class="project" id="office" aria-labelledby="office-title">
-    <div class="dialog-body">
-      <button type="button" class="close" aria-label="Close dialog" autofocus><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
-      <p class="meta">Academic · Mashhad, Iran</p>
-      <h3 id="office-title">Dynamic façade optimization</h3>
-      <div class="case">
-        <div class="gallery" data-switcher>
-          <div class="modes" role="group" aria-label="Dynamic façade optimization images">
-            <button type="button" aria-controls="office-concept" aria-pressed="true">Concept render</button>
-            <button type="button" aria-controls="office-figure-0" aria-pressed="false">Shading system</button>
-            <button type="button" aria-controls="office-figure-1" aria-pressed="false">Model</button>
-          </div>
-          <div aria-live="polite">
-            <figure class="concept" id="office-concept">
-              <div class="plate"><img src="assets/projects/office-concept.webp" width="764" height="508" alt="Folded metal panels at different angles reveal the glazing behind the screen." loading="lazy"></div>
-              <figcaption>Adjustable panels shade the south-facing office windows. <span>AI-assisted concept illustration</span></figcaption>
-            </figure>
-            <figure id="office-figure-0" hidden>
-              <div class="plate"><img src="assets/projects/office-1.jpeg" width="344" height="183" alt="The array of adjustable shading elements on the office façade." loading="lazy"></div>
-              <figcaption>The array of adjustable shading elements on the office façade.</figcaption>
-            </figure>
-            <figure id="office-figure-1" hidden>
-              <div class="plate"><img src="assets/projects/office-2.jpeg" width="377" height="246" alt="Geometry of the shading system in front of the south-facing glazing." loading="lazy"></div>
-              <figcaption>Geometry of the shading system in front of the south-facing glazing.</figcaption>
-            </figure>
-          </div>
-        </div>
-        <div class="case-copy">
-          <p>I tested ten angles for an office shading system. I used Galapagos to vary orientation, glazing properties, and window area to reduce heating and cooling loads. The selected design had a south-facing window-to-wall ratio of 42%.</p>
-          <p>I then used Honeybee and Wallacei in Grasshopper to compare shading angles. The two test days had very different cloud cover, yet both favored a 45° setting.</p>
-          <p class="credit">Office design study · Supervised by Dr. Mohammad Tahsildoost.</p>
-        </div>
-      </div>
-    </div>
-  </dialog>
   <dialog class="project" id="farhang" aria-labelledby="farhang-title">
     <div class="dialog-body">
       <button type="button" class="close" aria-label="Close dialog" autofocus><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
