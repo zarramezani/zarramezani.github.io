@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banafsheh Park · Outdoor environmental analysis | Zahra Ramezani</title>
+<meta name="description" content="Zahra Ramezani’s initial study of annual sun hours, solar radiation and sky view factor for the ongoing redesign of Banafsheh Park in Mashhad, Iran.">
+<meta name="theme-color" content="#091e39">
+<link rel="icon" href="../assets/zr-icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/source-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="park.css">
+<script defer src="park.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to project</a>
+<header><div class="wrap bar">
+<a class="brand" href="../" aria-label="Zahra Ramezani home"><img src="../assets/zr-monogram.svg" width="77" height="42" alt="ZR"><span>Zahra Ramezani</span></a>
+<a class="back" href="../#projects"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="#ffce42"><path d="M0 0h6v6H0zM10 0h6v6h-6zM0 10h6v6H0zM10 10h6v6h-6z"/></svg>All projects</a>
+</div></header>
+<main id="main">
+<section class="night" aria-labelledby="name">
+  <div class="wrap opening">
+    <div>
+      <p class="label">Mashhad, Iran · Redesign in progress</p>
+      <h1 id="name">Banafsheh Park</h1>
+      <p class="lead">Where would more shade make the biggest difference for children at play?</p>
+      <p class="summary">I mapped sunlight, solar radiation and sky visibility across this neighborhood park on Sajjad Boulevard. The landscape team is revising the design, and I’ll repeat the outdoor analysis once the new layout is ready.</p>
+    </div>
+    <figure>
+      <div class="aerial"><img src="../assets/projects/park-1.jpeg" width="783" height="525" fetchpriority="high" alt="Aerial rendering of play equipment in a clearing surrounded by trees and curving paths."></div>
+      <figcaption>Early landscape proposal by Zistavin Consulting Group</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="wrap study" aria-labelledby="study-title">
+  <div class="heading">
+    <div><p class="label">Initial analysis</p><h2 id="study-title">Sun and sky across the park</h2></div>
+    <div class="views" role="group" aria-label="Map view" hidden>
+      <button type="button" data-view="model" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 22 7.5v9L12 22 2 16.5v-9zM2 7.5 12 13l10-5.5M12 13v9"/></svg>3D view</button>
+      <button type="button" data-view="plan" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 10h10V3m0 12v6m4-8h4"/></svg>Plan</button>
+    </div>
+  </div>
+  <div class="study-grid">
+    <div class="metrics" role="group" aria-label="Environmental measure" hidden>
+      <button type="button" data-measure="sun" aria-pressed="true"><span>Annual sun hours</span></button>
+      <button type="button" data-measure="radiation" aria-pressed="false"><span>Solar radiation</span></button>
+      <button type="button" data-measure="sky" aria-pressed="false"><span>Sky view factor</span></button>
+    </div>
+    <div class="maps" aria-live="polite">
+      <figure id="sun-model"><img src="sun-model.png" width="1396" height="888" alt="The playground and a second open clearing appear yellow, with shorter periods of direct sun near the trees."><figcaption>Annual direct sun hours · 3D view</figcaption></figure>
+      <figure id="sun-plan" class="plan"><img src="sun-plan.png" width="1396" height="888" alt="Two bright areas along the length of the park mark the places with the most direct sunlight."><figcaption>Annual direct sun hours · Plan</figcaption></figure>
+      <figure id="radiation-model"><img src="radiation-model.png" width="1396" height="888" alt="Orange and red patches of high solar exposure surround the play equipment in the model."><figcaption>Solar radiation with trees · 3D view</figcaption></figure>
+      <figure id="radiation-plan" class="plan"><img src="radiation-plan.png" width="1396" height="888" alt="The solar radiation map shows the open areas in orange and pockets of shade near individual trees."><figcaption>Solar radiation with trees · Plan</figcaption></figure>
+      <figure id="sky-model"><img src="sky-model.png" width="1396" height="888" alt="The tree canopy and surrounding buildings frame two open areas in the sky view model."><figcaption>Sky view factor · 3D view</figcaption></figure>
+      <figure id="sky-plan" class="plan"><img src="sky-plan.png" width="1396" height="888" alt="Blue openings at the playground and the second clearing contrast with the tree-lined edges of the site."><figcaption>Sky view factor · Plan</figcaption></figure>
+    </div>
+    <div class="readings" aria-live="polite">
+      <div id="sun-reading">
+        <h3>How long is the playground in the sun?</h3>
+        <p>The playground and a second clearing receive some of the longest periods of direct sun. The trees break up this pattern along the perimeter and between the two openings.</p>
+        <div class="legend"><span>0 hours</span><span>3,258 hours</span></div>
+      </div>
+      <div id="radiation-reading">
+        <h3>Where does solar energy accumulate?</h3>
+        <p>The radiation map accounts for the strength of the sunlight as well as its duration. The orange and red areas around the play equipment receive more solar energy than the ground beneath the trees.</p>
+      </div>
+      <div id="sky-reading">
+        <h3>How much sky is visible?</h3>
+        <p>Sky view factor describes the fraction of the sky visible from a given point. The two clearings have a more open view of the sky. Tree crowns and nearby buildings limit that view at the edges.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="context" aria-labelledby="wind-title">
+  <div class="wrap paired">
+    <div>
+      <p class="label">Outdoor comfort</p>
+      <h2 id="wind-title">Shade and airflow</h2>
+      <p>Our team at ISB Group compared the solar exposure and thermal comfort study with airflow patterns and Mashhad’s wind rose. The next question is where new trees could shade the play area while leaving room for a breeze.</p>
+    </div>
+    <div class="wind">
+      <figure><div class="slice"><img src="../assets/projects/park-2.jpeg" loading="lazy" width="783" height="244" alt="Solar exposure and thermal comfort map of the park, with warmer colors in the open areas."></div><figcaption>Sun &amp; thermal comfort</figcaption></figure>
+      <figure><div class="slice"><img src="../assets/projects/park-2.jpeg" loading="lazy" width="783" height="244" alt="Initial natural ventilation study showing local variation in airflow across the park."></div><figcaption>Natural ventilation</figcaption></figure>
+      <figure><div class="slice"><img src="../assets/projects/park-2.jpeg" loading="lazy" width="783" height="244" alt="Wind rose for Mashhad with prominent sectors to the east and south."></div><figcaption>Mashhad wind rose</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="wrap paired credits" aria-labelledby="credit-title">
+  <div><p class="label">Project credits</p><h2 id="credit-title">Banafsheh Park</h2><p>Sajjad Boulevard, Mashhad, Iran</p></div>
+  <dl>
+    <div><dt>Outdoor environmental analysis</dt><dd>Zahra Ramezani, ISB Group</dd></div>
+    <div><dt>Landscape design</dt><dd>Zistavin Consulting Group</dd></div>
+    <div><dt>Concept rendering &amp; climate diagrams</dt><dd>ISB Group catalogue</dd></div>
+  </dl>
+</section>
+</main>
+<footer><div class="wrap bar"><a href="../#projects">All projects</a><a href="#top">Back to top</a></div></footer>
+<dialog aria-label="Enlarged project image">
+<div class="tools">
+<button type="button" aria-label="Zoom out" data-out>−</button>
+<button type="button" title="Reset zoom" aria-label="Reset zoom" data-fit>100%</button>
+<button type="button" aria-label="Zoom in" data-in>+</button>
+<button class="close" type="button" aria-label="Close image" autofocus>×</button></div>
+<figure><div class="viewer" tabindex="0" aria-label="Image detail"><div class="canvas"></div></div><figcaption></figcaption></figure>
+</dialog>
+
+</body></html>
