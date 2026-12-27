@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farapanel Factory · Energy and lighting analysis | Zahra Ramezani</title>
+<meta name="description" content="Zahra Ramezani’s energy and daylight analysis of Farapanel Factory in Mashhad. Explore the effects of rooflights, atrium shading and insulation on the factory floor.">
+<meta name="theme-color" content="#091e39">
+<link rel="icon" href="../assets/zr-icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/source-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="analysis.css">
+<script defer src="analysis.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to project</a>
+<header><div class="wrap bar">
+<a class="brand" href="../" aria-label="Zahra Ramezani home"><img src="../assets/zr-monogram.svg" width="77" height="42" alt="ZR"><span>Zahra Ramezani</span></a>
+<a class="back" href="../#projects"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="#ffce42"><path d="M0 0h6v6H0zM10 0h6v6h-6zM0 10h6v6H0zM10 10h6v6h-6z"/></svg>All projects</a>
+</div></header>
+<main id="main">
+<div class="opening"><div class="wrap">
+<div class="title">
+<div><p class="label">Industrial project · Mashhad, Iran</p>
+<h1>Farapanel Factory</h1></div>
+<dl class="byline">
+<div><dt>My role</dt><dd>Energy &amp; lighting analysis</dd></div>
+<div><dt>Architecture</dt><dd>Mahsa Sedaghat and team</dd></div>
+</dl></div>
+<div class="panorama">
+<figure><img src="hall.webp" width="1080" height="810" alt="Daylight entering the production hall through continuous rooflights above the red walkway." fetchpriority="high"></figure>
+<figure><img src="atrium.webp" width="810" height="1080" alt="The glazed roof over the planted atrium, red stair and elevated walkway." fetchpriority="high"></figure>
+</div></div></div>
+<nav aria-label="Project sections"><div class="wrap">
+<a href="#daylight">Daylight</a><a href="#shading">Shading</a><a href="#insulation">Insulation</a><a href="#method">Method</a>
+<a href="#top" class="up">Back to top</a>
+</div></nav>
+
+<section id="daylight" class="block wrap">
+<div class="intro">
+<div><p class="label">Daylight analysis</p><h2>Light on the factory floor</h2></div>
+<div><p class="lead">How much of a 4,200 m² factory can rely on daylight, and what does that daylight cost in cooling?</p>
+<p>At Farapanel Factory in Mashhad’s Razavi Industrial Estate, rooflights and a glazed atrium bring light deep into the production hall. I mapped where daylight reached the work areas and where direct sun could cause discomfort.</p></div>
+</div>
+<div class="maps">
+<div class="map-controls">
+<div role="group" aria-label="Daylight measure" class="selectors">
+<button aria-pressed="true" aria-controls="autonomy" data-map="autonomy"><span>Spatial daylight autonomy <small>sDA</small></span><b>77%</b></button>
+<button aria-pressed="false" aria-controls="exposure" data-map="exposure"><span>Annual sunlight exposure <small>ASE</small></span><b>15%</b></button>
+</div>
+<div aria-live="polite" class="reading">
+<p id="autonomy-text">Daylight alone provided at least 300 lux for at least half the occupied hours across 77% of the assessed floor area.</p>
+<p id="exposure-text" hidden>Direct sunlight exceeded 1,000 lux for more than 250 hours a year across 15% of the assessed area. I looked at shading to limit this exposure while retaining daylight.</p>
+</div>
+</div>
+<div class="map-figures">
+<figure id="autonomy"><img src="autonomy.png" width="975" height="568" alt="Daylight autonomy map with broad yellow and orange bands across the hall and cooler colours along the edges." loading="lazy"><figcaption>Warmer colours show where daylight reaches 300 lux more often.</figcaption></figure>
+<figure id="exposure" hidden><img src="exposure.png" width="975" height="568" alt="Direct sunlight exposure map with a brighter patch near the lower centre of the plan." loading="lazy"><figcaption>Lighter blues and greens show where direct sun exceeds 1,000 lux more often.</figcaption></figure>
+</div></div>
+</section>
+<section class="night" id="shading"><div class="block wrap">
+<p class="label">Solar control</p>
+<h2>How shading changes the cooling load</h2>
+<p class="lead">I compared four versions of the hall. The model without glazing had the lowest combined heating and cooling load, but it gave up daylight through the walls and roof.</p>
+<div class="comparison">
+<div>
+<div class="switch" aria-label="Annual load" role="group">
+<button data-load="total" aria-pressed="true">Combined</button>
+<button data-load="cool" aria-pressed="false">Cooling</button>
+<button data-load="heat" aria-pressed="false">Heating</button>
+</div>
+<figure class="annual" aria-live="polite" aria-atomic="true">
+<figcaption id="load-unit">Annual heating and cooling loads (kWh)</figcaption>
+<div data-heat="109208" data-cool="83046" data-total="192254"><span>No atrium or hall glazing</span><b>192,254</b><div class="track"><i style="width:72.90467414469144%"></i></div></div>
+<div data-heat="94013" data-cool="140558" data-total="234571"><span>Wall and roof glazing only</span><b>234,571</b><div class="track"><i style="width:88.951711375547%"></i></div></div>
+<div data-heat="76772" data-cool="186933" data-total="263706"><span>Glazing and unshaded atrium</span><b>263,706</b><div class="track"><i style="width:100%"></i></div></div>
+<div data-heat="86956" data-cool="163116" data-total="250072"><span>Glazing and shaded atrium</span><b>250,072</b><div class="track"><i style="width:94.82984839176963%"></i></div></div>
+</figure>
+</div>
+<div class="explain">
+<h3 id="finding">A lower load with shade</h3>
+<p id="finding-body">With the atrium in place, shading reduced the combined load from 263,706 to 250,072 kWh per year. The drop in cooling demand outweighed the extra heating needed in winter.</p>
+<p>The comparison supported retaining the atrium and rooflights, with shading to control low afternoon sun on the west façade.</p>
+</div>
+</div>
+</div></section>
+
+<section id="insulation" class="wrap block">
+<div class="intro">
+<div><p class="label">Envelope performance</p><h2>Where insulation made a difference</h2></div>
+<div><p class="lead">I tested an increase in roof insulation from 5 to 7 cm together with 2 cm of insulating mortar on the walls.</p>
+<p>In the shaded atrium model, annual heating demand fell by 17.5%. Cooling demand rose by 1.5%. Together, the two changes reduced the combined annual load by <strong>12,850 kWh (5.1%)</strong>.</p></div>
+</div>
+<div class="seasonal">
+<div class="chart-heading"><h3>Monthly heating and cooling loads</h3><div class="legend"><span>Base envelope</span><span>Added insulation</span></div></div>
+<div class="units">MWh per month</div>
+<div class="chart">
+<div class="axis" aria-hidden="true"><span>50</span><span>40</span><span>30</span><span>20</span><span>10</span><span>0</span></div>
+<div id="months" role="group" aria-label="Monthly loads. Select a month to inspect its values."><button data-name="January" data-base="25230.431906" data-upgrade="21461.775799000003" aria-pressed="true" aria-label="January, base envelope 25,230 kWh, added insulation 21,462 kWh"><span class="columns"><i style="height:50.46086381200001%"></i><i style="height:42.923551598%"></i></span><span class="abbr">Jan</span></button>
+<button data-name="February" data-base="18908.06324" data-upgrade="15802.426099999999" aria-pressed="false" aria-label="February, base envelope 18,908 kWh, added insulation 15,802 kWh"><span class="columns"><i style="height:37.81612648%"></i><i style="height:31.604852199999996%"></i></span><span class="abbr">Feb</span></button>
+<button data-name="March" data-base="7642.824500000001" data-upgrade="5936.2033" aria-pressed="false" aria-label="March, base envelope 7,643 kWh, added insulation 5,936 kWh"><span class="columns"><i style="height:15.285649000000001%"></i><i style="height:11.8724066%"></i></span><span class="abbr">Mar</span></button>
+<button data-name="April" data-base="4504.009" data-upgrade="4270.396" aria-pressed="false" aria-label="April, base envelope 4,504 kWh, added insulation 4,270 kWh"><span class="columns"><i style="height:9.008018%"></i><i style="height:8.540792%"></i></span><span class="abbr">Apr</span></button>
+<button data-name="May" data-base="16999.172029999998" data-upgrade="17939.43" aria-pressed="false" aria-label="May, base envelope 16,999 kWh, added insulation 17,939 kWh"><span class="columns"><i style="height:33.998344059999994%"></i><i style="height:35.87886%"></i></span><span class="abbr">May</span></button>
+<button data-name="June" data-base="37438.73" data-upgrade="37312.14" aria-pressed="false" aria-label="June, base envelope 37,439 kWh, added insulation 37,312 kWh"><span class="columns"><i style="height:74.87746000000001%"></i><i style="height:74.62428%"></i></span><span class="abbr">Jun</span></button>
+<button data-name="July" data-base="48948.18" data-upgrade="48149.04" aria-pressed="false" aria-label="July, base envelope 48,948 kWh, added insulation 48,149 kWh"><span class="columns"><i style="height:97.89636%"></i><i style="height:96.29808%"></i></span><span class="abbr">Jul</span></button>
+<button data-name="August" data-base="35675.79" data-upgrade="35760.32" aria-pressed="false" aria-label="August, base envelope 35,676 kWh, added insulation 35,760 kWh"><span class="columns"><i style="height:71.35158%"></i><i style="height:71.52064%"></i></span><span class="abbr">Aug</span></button>
+<button data-name="September" data-base="17993.34" data-upgrade="19108.21" aria-pressed="false" aria-label="September, base envelope 17,993 kWh, added insulation 19,108 kWh"><span class="columns"><i style="height:35.98668%"></i><i style="height:38.21642%"></i></span><span class="abbr">Sep</span></button>
+<button data-name="October" data-base="3493.7976" data-upgrade="4004.68596" aria-pressed="false" aria-label="October, base envelope 3,494 kWh, added insulation 4,005 kWh"><span class="columns"><i style="height:6.9875951999999995%"></i><i style="height:8.00937192%"></i></span><span class="abbr">Oct</span></button>
+<button data-name="November" data-base="10647.3422" data-upgrade="8582.279199999999" aria-pressed="false" aria-label="November, base envelope 10,647 kWh, added insulation 8,582 kWh"><span class="columns"><i style="height:21.294684399999998%"></i><i style="height:17.164558399999997%"></i></span><span class="abbr">Nov</span></button>
+<button data-name="December" data-base="22590.395069" data-upgrade="18895.371841" aria-pressed="false" aria-label="December, base envelope 22,590 kWh, added insulation 18,895 kWh"><span class="columns"><i style="height:45.180790138%"></i><i style="height:37.790743682%"></i></span><span class="abbr">Dec</span></button></div>
+</div>
+<div class="readout" aria-live="polite" aria-atomic="true">
+<strong id="month">January</strong><span>Base envelope <b id="original">25,230 kWh</b></span><span>Added insulation <b id="improved">21,462 kWh</b></span><strong id="delta">14.9% lower</strong>
+</div>
+<p class="caption">January saw the largest drop in demand. The insulated model used slightly more energy for heating and cooling in May and from August through October.</p>
+</div>
+</section>
+
+<section class="mist" id="method"><div class="wrap block">
+<div class="method">
+<div><p class="label">Simulation method</p><h2>Inside the model</h2>
+<p>I used DesignBuilder to compare the factory’s thermal loads with two reference models under Part 19 of Iran’s National Building Regulations. I kept operating hours and internal loads fixed across the comparisons.</p>
+<p>The figures describe the heat the building would need to gain or lose to maintain the set temperatures. They exclude equipment efficiency and do not predict the factory’s utility bills.</p></div>
+<figure><img src="model.png" alt="DesignBuilder model showing the segmented industrial roof, rooflights and envelope zones." width="1446" height="843" loading="lazy"><figcaption>Factory envelope and roof openings in DesignBuilder</figcaption></figure>
+</div>
+<details><summary>Operating schedule and model inputs</summary>
+<dl class="inputs">
+<div><dt>Operating hours</dt><dd>07:00–18:00, Saturday to Thursday</dd></div>
+<div><dt>Heating and cooling setpoints</dt><dd>20 °C and 28 °C</dd></div>
+<div><dt>Occupancy</dt><dd>1 person per 20 m²</dd></div>
+<div><dt>LED lighting power density</dt><dd>7.5 W/m²</dd></div>
+<div><dt>Equipment power density</dt><dd>4 W/m²</dd></div>
+<div><dt>Air leakage at 50 Pa</dt><dd>9 m³/(h·m²)</dd></div>
+</dl></details>
+<details><summary>Annual loads and Part 19 reference models</summary>
+<table><caption>Annual thermal loads in kWh</caption><thead><tr><th scope="col">Envelope</th><th scope="col">Heating</th><th scope="col">Cooling</th><th scope="col">Total</th></tr></thead>
+<tbody>
+<tr><th scope="row">Base envelope</th><td>86,956</td><td>163,116</td><td>250,072</td></tr>
+<tr><th scope="row">Added insulation</th><td>71,714</td><td>165,509</td><td>237,222</td></tr>
+<tr><th scope="row">EC reference</th><td>67,182</td><td>235,150</td><td>302,333</td></tr>
+<tr><th scope="row">EC+ reference</th><td>49,608</td><td>232,553</td><td>282,160</td></tr>
+</tbody></table>
+<p class="caption">The simulation reports annual totals separately. Rounding can cause a 1 kWh difference between a total and the sum of its components.</p></details>
+</div></section>
+<div class="wrap closing">
+<div class="exterior">
+<figure><img src="aerial.webp" width="960" height="993" loading="lazy" alt="Aerial rendering of the factory’s repeated roof bays in the industrial estate."></figure>
+<figure><img src="street.webp" width="1080" height="866" loading="lazy" alt="Street rendering of the factory’s stepped façade with red accents and vertical fins."></figure>
+</div>
+<div class="credits">
+<div><p class="label">Project credits</p><h2>Farapanel Factory</h2><p>Razavi Industrial Estate, Mashhad, Iran</p></div>
+<dl>
+<div><dt>Energy &amp; lighting analysis</dt><dd>Zahra Ramezani, ISB Group</dd></div>
+<div><dt>Architectural design</dt><dd>Mahsa Sedaghat and team</dd></div>
+<div><dt>Project materials</dt><dd>Farapanel energy study and ISB Group catalogue</dd></div>
+</dl>
+</div></div>
+</main>
+<footer><div class="wrap bar"><a href="../#projects">All projects</a><a href="#top">Back to top</a></div></footer>
+<dialog aria-label="Enlarged project image">
+<div class="tools">
+<button type="button" aria-label="Zoom out" data-out>−</button>
+<button type="button" title="Reset zoom" aria-label="Reset zoom" data-fit>100%</button>
+<button type="button" aria-label="Zoom in" data-in>+</button>
+<button class="close" type="button" aria-label="Close image" autofocus>×</button></div>
+<figure><div class="viewer" tabindex="0" aria-label="Image detail"><div class="canvas"></div></div><figcaption></figcaption></figure>
+</dialog>
+
+</body></html>
